@@ -77,6 +77,7 @@ namespace AdditionApp.Tests
             //Act
             commandExecutor.ExecuteCommand(new IncrementCommand(calc));
             commandExecutor.UndoCommand();
+
             //Assert
             Assert.Equal(initialValue, calc.CalculationValue);
         }
@@ -97,6 +98,7 @@ namespace AdditionApp.Tests
             commandExecutor.ExecuteCommand(new IncrementCommand(calc));
             commandExecutor.UndoCommand();
             commandExecutor.UndoCommand();
+
             //Assert
             Assert.Equal(initialValue, calc.CalculationValue);
             Assert.Contains("No commands to undo.", writer.ToString());

@@ -1,10 +1,10 @@
 ﻿namespace AdditionApp.Models
 {
-    internal class AdditionCalculator(int CalculationValue)
+    internal class AdditionCalculator(long CalculationValue)
     {
-        public int CalculationValue { get; private set; } = CalculationValue;
+        public long CalculationValue { get; private set; } = CalculationValue;
 
-        private Stack<int> randValueHist = new Stack<int>();
+        private Stack<long> randValueHist = new Stack<long>();
         public void Increment() => CalculationValue++;
 
         public void Decrement() => CalculationValue--;

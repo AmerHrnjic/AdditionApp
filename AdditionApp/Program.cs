@@ -29,14 +29,15 @@ while (true)
     Console.Write("Commands: ");
 
     string? commands = Console.ReadLine();
+    var commandList = string.IsNullOrWhiteSpace(commands) ?
+        new List<string>() :
+        commands.Split(',').Select(cmd => cmd.Trim().ToLower()).Where(cmd => !string.IsNullOrWhiteSpace(cmd)).ToList();
 
-    if (string.IsNullOrWhiteSpace(commands))
+    if (string.IsNullOrWhiteSpace(commands) || !commandList.Any())
     {
         Console.WriteLine("No commands entered. Please enter valid commands.\n");
         continue;
     }
-
-    var commandList = commands.Split(',').Select(cmd => cmd.Trim().ToLower()).Where(cmd => !string.IsNullOrWhiteSpace(cmd)).ToList();
 
     if (commandList.Any(cmd => !validCommands.Contains(cmd)))
     {
