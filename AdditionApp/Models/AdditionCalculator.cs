@@ -2,6 +2,8 @@
 {
     internal class AdditionCalculator(int CalculationValue)
     {
+        public int CalculationValue { get; private set; } = CalculationValue;
+
         private Stack<int> randValueHist = new Stack<int>();
         public void Increment() => CalculationValue++;
 

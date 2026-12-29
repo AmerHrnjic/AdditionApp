@@ -1,3 +1,4 @@
 <Solution>
+  <Project Path="AdditionApp.Tests/AdditionApp.Tests.csproj" Id="c9a84229-cccf-4c18-898b-5bad034f5bcc" />
   <Project Path="AdditionApp/AdditionApp.csproj" />
 </Solution>
