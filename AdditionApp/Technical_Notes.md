@@ -6,7 +6,7 @@ This document contains notes for the AdditionApp project.
 - The task states that program accepts one command line argument. I will assume that it is passed when calling dotnet run. For example, `dotnet run -- 1` will set initial value to 1.
 - The task does not state weather input is a single command or multiple commands. I will assume that it can be either a single command or multiple commands separated by commas. For example, `increment,decrement,double` will execute the three commands in sequence.
 - The task does does not require and exit command. I will assume that the program will exit when the user presses Ctrl+C or closes the console window.
-- The tas does not require any specific output format. I will format the output as I see fit.
+- The task does not require any specific output format. I will format the output as I see fit.
 
 ## Decisions
 - I will use Command behavioral design pattern to encapsulate the commands as objects. This allows for easy addition of new commands in the future and also respects the tehcnical requirement of the ticket where each command has its own class.
